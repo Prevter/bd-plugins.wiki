@@ -4,6 +4,6 @@ Please note that everything you see here is subject to change, so the informatio
 
 ## Contents
 - [Plugin Library](https://github.com/Prevter/bd-plugins/wiki/Plugin-Library)
-- TurboStream
+- [TurboStream](https://github.com/Prevter/bd-plugins/wiki/Plugin:-TurboStream)
 - Invisicord
 - DeadRussians
